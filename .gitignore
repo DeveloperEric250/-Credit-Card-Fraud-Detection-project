@@ -40,3 +40,4 @@ remove_threshold_table_color.py
 update_declaration.py
 update_group_details.py
 update_notebook_details.py
+update_repository_link.py

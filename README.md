@@ -52,6 +52,8 @@ probability threshold of **0.7**, with **0.9259 Precision** and **0.7895 Recall*
 
 ## Project Files
 
+- **GitHub Repository:** https://github.com/DeveloperEric250/-Credit-Card-Fraud-Detection-project
+
 - `CreditCardFraudDetection.ipynb` - complete implementation
 - `creditcard.csv` - local dataset
 - `figures/` - generated charts and result CSV files
