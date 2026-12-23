@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local Office/cache files
+~$*.docx
+*.tmp
+
+# Submission source/duplicate files
+Credit_Card_Fraud_Detection_Report.docx
+Report_CreditCardFraudDetection.md
+
+# Dataset is distributed through the Kaggle link in README.md
+creditcard.csv
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated report-editing scripts
+add_group_number.py
+add_university_logo.py
+combine_member_details.py
+humanize_report.py
+make_text_black.py
+merge_fraud_report.py
+remove_all_table_colors.py
+remove_cover_subtitle.py
+remove_dates_signature.py
+remove_group_number.py
+remove_table_header_color.py
+remove_threshold_table_color.py
+update_declaration.py
+update_group_details.py
+update_notebook_details.py

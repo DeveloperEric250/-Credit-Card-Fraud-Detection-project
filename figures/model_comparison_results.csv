@@ -1,0 +1,4 @@
+Model,Precision (Fraud),Recall (Fraud),F1-Score (Fraud),ROC-AUC,PR-AUC
+Logistic Regression (SMOTE),0.0538,0.8737,0.1013,0.9641,0.6795
+Random Forest (Balanced),0.9589,0.7368,0.8333,0.939,0.8116
+XGBoost (Weighted),0.8636,0.8,0.8306,0.9725,0.8118
